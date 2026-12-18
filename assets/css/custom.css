@@ -1,0 +1,24 @@
+/* Penyesuaian tema gelap AutoWash di atas AdminLTE. */
+body { background-color: #111827; }
+.app-main, .app-footer { background-color: #111827; }
+.app-header, .app-sidebar { background-color: #0b1220 !important; }
+.app-sidebar .sidebar-brand { border-bottom: 1px solid #1f2937; }
+.sidebar-brand .brand-text { font-weight: 600; letter-spacing: .5px; }
+.card { background-color: #1f2937; border-color: #374151; }
+.card-header { border-bottom-color: #374151; }
+.table { --bs-table-bg: transparent; }
+.form-control, .form-select { background-color: #111827; border-color: #374151; }
+.auth-box { width: min(440px, 94vw); }
+.hero { padding: 5rem 0 4rem; background: linear-gradient(135deg, #0b1220, #1e3a5f); }
+.footer-public { border-top: 1px solid #374151; color: #9ca3af; }
+
+/* Cetak bukti pembayaran: sembunyikan menu dan tombol. */
+@media print {
+    .app-header, .app-sidebar, .app-footer, .no-print, .app-content-header { display: none !important; }
+    .app-wrapper { display: block; }
+    .app-main { margin: 0 !important; }
+    body, .app-main, .card { background: #fff !important; color: #000 !important; }
+}
+
+/* Logo AutoWash (assets/img/logo.png) */
+.brand-image { height: 32px; width: auto; margin: 0 .6rem 0 .8rem; }
